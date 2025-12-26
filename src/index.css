@@ -1,0 +1,12 @@
+:root {
+    --primary-gradient: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    --surface-border: rgba(0, 0, 0, 0.08);
+}
+
+body {
+    background-color: #fafafa;
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #334155;
+}
